@@ -14,6 +14,7 @@ There are multiple paths through this repository.
 * *"I have some Python experience."*
   * You might narrow your focus by data type, either:
     * Neural field data
+
       [Analysis of Rhythmic Activity in an Electrocorticogram](https://github.com/Mark-Kramer/Case-Studies-Python/blob/master/Analysis%20of%20Rhythmic%20Activity%20in%20an%20Electrocorticogram/Analysis%20of%20rhythmic%20activity%20in%20the%20Electrocorticogram.ipynb)
 
 (chap- ters 2–7) or spike train data (chapters 8–10). Or, you might narrow your focus by method type, namely, spectral analysis (chapters 3, 4, 10), generalized linear models (chapters 9, 10), coherence (chapters 5 and 11), or cross-frequency coupling (chapter 7). Each chapter consists of a separate case study and may be selected a` la carte for targeted investigation.
