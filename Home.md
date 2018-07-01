@@ -13,7 +13,7 @@ There are multiple paths through this repository.
 
 * *"I have some Python experience."*
   * You might narrow your focus by data type, either:
-    * Neural field data
+    * **Neural field data**
 
       [The Event-Related Potential](https://github.com/Mark-Kramer/Case-Studies-Python/blob/master/The%20Event-Related%20Potential/The%20Event-Related%20Potential.ipynb)
 
@@ -23,5 +23,5 @@ There are multiple paths through this repository.
 
       [Cross-Frequency-Coupling](https://github.com/Mark-Kramer/Case-Studies-Python/blob/master/Cross-Frequency-Coupling/Cross-Frequency-Coupling.ipynb)
 
-    * Spike train data
+    * **Spike train data**
 
