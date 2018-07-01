@@ -7,7 +7,7 @@ approach. Each module begins with a motivating dataset and then proceeds with ha
 
 There are multiple paths through this repository.
 
-* If you’ve never used Python before and are new to data analysis, we recommend beginning with
+* *I've never used Python before, and I'm new to data analysis*
 
   * [Introduction to Python](https://github.com/Mark-Kramer/Case-Studies-Python/blob/master/Introduction%20to%20Python/Python.ipynb)
 
